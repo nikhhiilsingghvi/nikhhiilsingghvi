@@ -238,7 +238,7 @@
 
 ## 🚗 Intelligent Multimodal Edge-AI Crash Detection
 
-> Real-time crash detection for intelligent surveillance on NVIDIA Jetson. **92% F1 Score.**
+> Real-time crash detection for intelligent surveillance on NVIDIA Jetson.
 
 <p align="center">
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
@@ -247,7 +247,7 @@
 <img src="https://img.shields.io/badge/NVIDIA%20Jetson-76B900?style=flat-square&logo=nvidia&logoColor=white"/>
 </p>
 
-✨ **Key Features:** Multi-Scale Temporal Transformers · ST-GNN · TensorRT optimization · **92% F1 Score** · Real-time edge inference
+✨ **Key Features:** Multi-Scale Temporal Transformers · ST-GNN · TensorRT optimization · Real-time edge inference
 
 ---
 
